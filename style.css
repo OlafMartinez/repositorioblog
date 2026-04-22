@@ -4,47 +4,12 @@ body {
   background-color: #eaeaea;
 }
 
-
-nav {
-  position: sticky;
-  top: 0;
-  background: #f18334;
-  color: white;
-  display: flex;
-  justify-content: space-between;
-  padding: 15px;
-}
-
-nav ul {
-  list-style: none;
-  display: flex;
-  gap: 15px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-}
-
-nav a:hover {
-  color: black;
-}
-
-
-.container {
-  display: flex;
-  padding: 20px;
-}
-
-.text {
-  width: 50%;
-}
-
-.image img {
+.carousel-item img {
+  height: 400px;
   width: 100%;
+  object-fit: cover;
   border-radius: 10px;
 }
-
 
 footer {
   background: #222;
@@ -54,9 +19,8 @@ footer {
   margin-top: 20px;
 }
 
-
 input, textarea {
-  width: 80%;
+  width: 100%;
   padding: 10px;
 }
 
